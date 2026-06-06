@@ -1,0 +1,93 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Proyecto Final - El Mundo de los Dinosaurios</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header> 
+        <div class="container"> 
+            <p class="logo">Mundo Dinosaurio</p> 
+            <nav>
+                <a href="#hero">Página principal</a>
+                <a href="#quienes-fueron">Dinosaurios</a>
+                <a href="#cuantos-tipos">Especies</a>
+                <a href="#lo-que-veremos">Historia e Impacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <h1>Aprendiendo a usar HTML y CSS</h1>
+        <button onclick="document.getElementById('quienes-fueron').scrollIntoView({behavior: 'smooth'});">Empecemos</button>
+    </section>
+
+    <section id="quienes-fueron">
+        <div class="container"> 
+           
+            <div class="img-container">
+                <img src="https://img.magnific.com/fotos-premium/escena-dinosaurios-pastando-antiguas-praderas_1079150-345958.jpg?semt=ais_hybrid&w=740&q=80" alt="Fósil de dinosaurio" class="imagen-adaptable">
+            </div>
+            <h2>Los <span class="color-acento">primeros</span> en la tierra</h2>
+            <p>Fueron un grupo de reptiles prehistóricos que vivieron durante la Era Mesozoica (hace entre 245 y 66 millones de años). El término “dinosaurio” significa “lagarto terrible” en griego. Fueron los vertebrados terrestres dominantes durante más de 135 millones de años, adaptándose a casi todos los entornos del planeta.</p>
+        </div> 
+    </section>
+
+    <section id="cuantos-tipos">
+        <div class="container"> 
+            <h2>Variedad de dinosaurios</h2>
+            <div class="variedad-contenedor">
+                
+                <div class="carta">
+                    <h3>Especies</h3>
+                    <p>Existen más de 700 especies de dinosaurios conocidas hasta ahora, desde los pacíficos gigantes de cuello largo hasta ágiles cazadores del tamaño de una gallina.</p>
+                    <button>Ver especies</button>
+                </div>
+
+                <div class="carta">
+                    <h3>Tipos de dinosaurios</h3>
+                    <p>Los dinosaurios se clasifican principalmente en dos grandes grupos según la estructura de su cadera: los Saurisquios (cadera de lagarto) y los Ornitisquios (cadera de ave).</p>
+                    <button>Ver tipos</button>
+                </div>
+
+                <div class="carta">
+                    <h3>Características</h3>
+                    <p>Tienen una variedad de características que los distinguen, como su postura erguida (patas debajo del cuerpo), huevos con cáscara dura y un metabolismo sorprendentemente activo.</p>
+                    <button>Ver características</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="lo-que-veremos">
+        <div class="container"> 
+            <h2>Contenido del Proyecto</h2>
+            
+            <div class="img-container-lista">
+                <img src="https://media.istockphoto.com/id/1437654600/es/foto/dinosaurio-brachiosaurus-en-agua-junto-a-islas-con-palmeras.jpg?s=612x612&w=0&k=20&c=lPu46XwUvsHRo2IuULr0dZi9iHoZ9hegXFnuGaH6MSE=" alt="Silueta T-Rex" class="imagen-adaptable">
+            </div>
+
+            <ul class="lista-temas">
+                <li>
+                    <strong>✅ Historia de los dinosaurios:</strong> 
+                    <span>Un recorrido completo desde su aparición en el período Triásico, su época dorada en el Jurásico, hasta su fin en el Cretácico.</span>
+                </li>
+                <li>
+                    <strong>✅ Tipos y características:</strong> 
+                    <span>Análisis detallado de sus dietas (herbívoros y carnívoros), mecanismos de defensa, crestas, armaduras óseas y garras.</span>
+                </li>
+                <li>
+                    <strong>✅ Extinción e impacto:</strong> 
+                    <span>Cómo fue la caída del gran imperio de los gigantes que habitaban el planeta y qué fue de ellos.</span>
+                </li>
+            </ul>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Proyecto Final FJG. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
